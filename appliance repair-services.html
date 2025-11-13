@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Appliance Repair Services</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f8fb;
+    }
+    
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background:   #003366;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo-img {
+  width: 40px; /* adjust as needed */
+  height: auto;
+  margin-right: 10px;
+}
+.logo span {
+  color: #fcfc03;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #fefefe;
+  font-weight: 500;
+}
+
+.call-btn {
+  background: #fdfcfb;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  font-size: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 40px 60px;
+      background-color: #fff8f1;
+    }
+
+    .left-content {
+      flex: 1;
+      min-width: 300px;
+      max-width: 60%;
+      padding-right: 20px;
+    }
+
+    .left-content h2 {
+      font-size: 28px;
+      color: #003366;
+      margin-bottom: 10px;
+    }
+
+    .left-content p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #444;
+      text-align: justify;
+    }
+
+    .dropdowns {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    select {
+      padding: 10px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .right-image {
+      flex: 1;
+      min-width: 280px;
+      max-width: 450px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .right-image img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .services-section {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .services-section h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .services-section p {
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      position: relative;
+      background-color: #fff;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card-text {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 10px;
+      background:  #003366;
+      color: white;
+      text-align: center;
+    }
+
+    .card-text h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+    }
+
+    .card-text button {
+      background-color: #fcfc03;
+      color: rgb(16, 15, 15);
+      border: none;
+      padding: 6px 14px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .card-text button:hover {
+      background-color:  #003366;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+  <img src="images/website logo.png" alt="Logo" class="logo-img">
+  <span>Service <strong>Connect</strong></span>
+</div>
+
+    <nav>
+      <a href="why service connect.html">Why Service Connect</a>
+      <a href="track my order.html">Track my order</a>
+      <a href="work with us/work with us.html">Work with us</a>
+      <a href="tel:+923001234567" class="call-button">Call us 📞</a>
+
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="left-content">
+      <h2> Home Appliance Repair Services</h2>
+      <p>
+        At Service Connect, we understand how essential your home appliances are to your daily comfort and convenience. Our Home Appliance Repair service is designed to provide quick, reliable, and affordable solutions for all your household equipment needs. Whether it's a malfunctioning refrigerator, a noisy washing machine, a faulty air conditioner, or a broken microwave, our team of experienced technicians is equipped with the tools and expertise to diagnose and fix issues on the spot. We pride ourselves on offering same-day service, genuine spare parts, and transparent pricing—ensuring your appliances are up and running in no time. With a strong focus on customer satisfaction and safety, we aim to restore your home’s efficiency without the hassle. 
+        <br><br>
+            Book now and experience stress-free, professional appliance repair services at your doorstep.
+      </p>
+      <div class="dropdowns">
+        <select>
+          <option>Lahore</option>
+        </select>
+        <select>
+          <option>Choose a type of service</option>
+          <option>AC installation & Repair</option>
+          <option>Washing Machine Repair </option>
+          <option>Fan installation & repair</option>
+           <option>Stone Oven Repair</option>
+          <option>Microwave Repair</option>
+          <option>Water Dispancer Repair </option>
+          <option>Refrigerator & Deep freezer Repair</option>
+          <option>Dish washer Repair</option>
+         
+
+        </select>
+      </div>
+    </div>
+
+     <div class="right-image">
+      <img src="images/banner appliance repair.jpg" alt="appliance repair Banner">
+    </div>
+  </div>
+
+  <section class="services-section">
+    <h2>Select Your Desired Service Now!</h2>
+    <p>We are presenting the ultimate installation, repair, maintenance, and sterilizing services.</p>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <img src="images/AC install pic.jpg" alt="AC installation">
+        <div class="card-text">
+          <h3>AC installation & Repair </h3>
+           <a href="appliace-categories/ac-installation.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/fan pic.jpg" alt="fan repair">
+        <div class="card-text">
+          <h3>Fan install & Repair</h3>
+           <a href="appliance-categories/fan-installation.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/washing machine pic.jpg" alt="Washing Machine">
+        <div class="card-text">
+          <h3>Washing machine Repair</h3>
+           <a href="appliance-categories/washing machine-repair.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/Stone oven pic.jpg" alt="Stone oven">
+        <div class="card-text">
+          <h3>Stone oven repair & install</h3>
+            <a href="appliace-categories/stone oven-repair.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/Refrigerator pic.jpg" alt="Refrigerator">
+        <div class="card-text">
+          <h3>Refrigerator & freezer repair</h3>
+            <a href="appliace-categories/refrigerator & freezer -repair.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/Microwave pic.jpg" alt="Microwave">
+        <div class="card-text">
+          <h3>Microwave Repair</h3>
+            <a href="appliance repair-categories/microwave-repair.html">
+          <button>Book Now</button>   </a>
+        </div>
+      </div>
+
+        <div class="service-card">
+        <img src="images/Water dispancer pic.jpg" alt="Water dispancer">
+        <div class="card-text">
+          <h3>Water Dispenser Repair</h3>
+             <a href="appliance repair-categories/water dispancer-repair.html">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/Dish Washer pic.jpg" alt="Dish Washer">
+        <div class="card-text">
+          <h3>Dishwasher Repair </h3>
+           <a href="appliance-categories/dishwasher-repair.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cleaning Services</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f8fb;
+    }
+    
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background:   #003366;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo-img {
+  width: 40px; /* adjust as needed */
+  height: auto;
+  margin-right: 10px;
+}
+.logo span {
+  color: #fcfc03;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #f5f0f0;
+  font-weight: 500;
+}
+
+.call-btn {
+  background: #f5f3f1;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  font-size: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 40px 60px;
+      background-color: #fff8f1;
+    }
+
+    .left-content {
+      flex: 1;
+      min-width: 300px;
+      max-width: 60%;
+      padding-right: 20px;
+    }
+
+    .left-content h2 {
+      font-size: 28px;
+      color:  #003366;
+      margin-bottom: 10px;
+    }
+
+    .left-content p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #444;
+      text-align: justify;
+    }
+
+    .dropdowns {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    select {
+      padding: 10px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+     .right-image {
+      flex: 1;
+      min-width: 280px;
+      max-width: 450px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .right-image img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .services-section {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .services-section h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .services-section p {
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      position: relative;
+      background-color: #fff;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card-text {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 10px;
+      background:  #003366;
+      color: white;
+      text-align: center;
+    }
+
+    .card-text h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+    }
+
+    .card-text button {
+      background-color: #fcfc03;
+      color: rgb(13, 13, 13);
+      border: none;
+      padding: 6px 14px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .card-text button:hover {
+      background-color:  #003366;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+     <div class="logo">
+  <img src="images/website logo.png" alt="Logo" class="logo-img">
+  <span>Service <strong>Connect</strong></span>
+</div>
+
+    <nav>
+      <a href="why service connect.html">Why Service Connect</a>
+      <a href="track my order.html">Track my order</a>
+      <a href="work with us/work with us.html">Work with us</a>
+      <a href="tel:+923001234567" class="call-button">Call us 📞</a>
+
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="left-content">
+      <h2>Cleaning Services</h2>
+      <p>
+        At Service Connect, our Cleaning Services are tailored to deliver spotless results and unmatched convenience to both residential and commercial clients. We understand the importance of cleanliness for a healthy, comfortable, and productive living or working environment. That’s why we offer a full range of professional cleaning solutions performed by skilled and background-verified cleaners. Whether you need regular home cleaning, deep cleaning, move-in/move-out cleaning, office cleaning, post-construction cleanup, or specialized services like sofa, carpet, and mattress cleaning — we’ve got you covered.
+        <br><br>
+              Clean living begins with a simple click — book your cleaning service with Service Connect today!
+      </p>
+      <div class="dropdowns">
+        <select>
+          <option>Lahore</option>
+        </select>
+        <select>
+          <option>Choose a type of service</option>
+          <option>Leak Repair</option>
+          <option>Drain Cleaning</option>
+          <option>Water Heater</option>
+        </select>
+      </div>
+    </div>
+
+     <div class="right-image">
+      <img src="images/banner cleaning.jpg" alt="cleaning Banner">
+    </div>
+  </div>
+
+  <section class="services-section">
+    <h2>Select Your Desired Service Now!</h2>
+    <p>We are presenting the ultimate installation, repair, maintenance, and sterilizing services.</p>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <img src="images/floor cleaning pic.jpg" alt="Floor cleaning">
+        <div class="card-text">
+          <h3> Floor Cleaning</h3>
+          <a href="cleaning-categories/floor-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/carpet cleaning pic.jpg" alt="Carpet Cleaning">
+        <div class="card-text">
+          <h3> Carpet Cleaning</h3>
+          <a href="cleaning-categories/carpet-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/window cleaning pic.jpg" alt="Window cleaning">
+        <div class="card-text">
+          <h3> Window Cleaning  </h3>
+          <a href="cleaning-categories/window-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/matress cleaning pic.jpg" alt="Matress Cleaning">
+        <div class="card-text">
+          <h3>Matress Cleaning</h3>
+          <a href="cleaning-categories/matress-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/curtain pic.jpg" alt="Curtain cleaning">
+        <div class="card-text">
+          <h3> Curtain Cleaning </h3> 
+          <a href="cleaning-categories/curtain-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+      
+      <div class="service-card">
+        <img src="images/deep cleaning pic.jpg" alt="deep cleaning">
+        <div class="card-text">
+          <h3>Deep Cleaning </h3> 
+          <a href="cleaning-categories/deep-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+
+      <div class="service-card">
+        <img src="images/sofa cleaning pic.jpg" alt="sofa cleaning">
+        <div class="card-text">
+          <h3> Sofa Cleaning</h3>
+          <a href="cleaning-categories/sofa-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+
+      <div class="service-card">
+        <img src="images/kitchen cleaning pic.jpg" alt="kitchen cleaning">
+        <div class="card-text">
+          <h3>Kitchen Cleaning</h3>
+          <a href="cleaning-categories/kitchen-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+
+
+      <div class="service-card">
+        <img src="images/bathroom cleaning pic.jpg" alt="Bathroom cleaning">
+        <div class="card-text">
+          <h3>Bathroom Cleaning</h3>
+          <a href="cleaning-categories/bathroom-cleaning.php">
+          <button>Book Now</button> </a>
+       </div>
+      </div>
+
+
+      <div class="service-card">
+        <img src="images/glass cleaning pic.jpg" alt="Glass Cleaning ">
+        <div class="card-text">
+          <h3>Glass Cleaning</h3>
+          <a href="cleaning-categories/glass-cleaning.php">
+          <button>Book Now</button> </a>
+        </div>
+      </div>
+
+
+
+
+
+
+    </div>
+  </section>
+
+</body>
+</html>
